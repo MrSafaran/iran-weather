@@ -1,0 +1,25 @@
+# Compiled binaries
+iran-weather
+iran-weather.exe
+*.exe
+*~
+
+# Frontend build output and dependencies
+web/node_modules/
+web/dist/
+
+# Go test artifacts
+*.test
+*.out
+coverage.*
+
+# Local config and logs
+.env
+.env.*
+*.log
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
